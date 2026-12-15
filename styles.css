@@ -281,7 +281,7 @@ body.is-intro-locked {
 .site-intro__script {
   margin: 0;
   font-family: var(--font-script);
-  font-size: clamp(3.3rem, 11vw, 5.4rem);
+  font-size: clamp(2.45rem, 8.2vw, 4.4rem);
   font-weight: 400;
   line-height: 0.98;
   background: linear-gradient(110deg, #FFE9F4 15%, #FFFFFF 44%, #FFB9D9 64%, #FFE9F4 88%);
@@ -1167,7 +1167,7 @@ a {
 .hero-split-right {
   margin: 0;
   font-family: var(--font-serif);
-  font-size: clamp(1.75rem, 3.2vw, 3.3rem);
+  font-size: clamp(1.55rem, 2.75vw, 2.85rem);
   font-weight: 400;
   letter-spacing: -0.02em;
   line-height: 1;
@@ -1362,7 +1362,7 @@ a {
 .masthead-line__type {
   display: block;
   font-family: 'Cormorant Garamond', var(--font-serif);
-  font-size: clamp(2.6rem, 5.8vw, 5.5rem);
+  font-size: clamp(2.2rem, 5.1vw, 4.85rem);
   font-weight: 500;
   line-height: 0.94;
   letter-spacing: 0.08em;
@@ -1487,6 +1487,107 @@ a {
   flex-wrap: wrap;
   gap: 12px;
   margin-top: 26px;
+}
+
+/* Bottom Live Hero Walkthrough Section Tag HUD */
+.hero-scene-hud {
+  position: absolute;
+  left: 50%;
+  bottom: clamp(18px, 3.8vh, 34px);
+  z-index: 5;
+  width: min(490px, calc(100% - 32px));
+  padding: 13px 18px 14px;
+  border-radius: 18px;
+  background: rgba(28, 10, 20, 0.72);
+  border: 1px solid rgba(255, 185, 217, 0.28);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  box-shadow: 0 18px 40px rgba(28, 10, 20, 0.42);
+  color: #ffffff;
+  pointer-events: none;
+  opacity: 0;
+  transform: translate3d(-50%, 16px, 0);
+  will-change: opacity, transform;
+}
+
+.hero-scene-hud__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 5px;
+}
+
+.hero-scene-hud__tag-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-width: 0;
+}
+
+.hero-scene-hud__kicker {
+  font-size: 0.64rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #FFB9D9;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.hero-scene-hud__bars {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  flex-shrink: 0;
+}
+
+.hero-scene-hud__bars span {
+  width: 16px;
+  height: 3px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.24);
+  transition: width 0.32s var(--ease-out), background-color 0.28s ease;
+}
+
+.hero-scene-hud__bars span.is-active {
+  width: 28px;
+  background: #FFB9D9;
+}
+
+.hero-scene-hud__title {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 400;
+  font-size: clamp(1.08rem, 2.2vw, 1.36rem);
+  line-height: 1.15;
+  color: #FFFFFF;
+}
+
+.hero-scene-hud__desc {
+  margin: 3px 0 0;
+  font-size: 0.76rem;
+  line-height: 1.42;
+  color: rgba(255, 233, 244, 0.84);
+}
+
+.hero-scene-hud.is-swapping .hero-scene-hud__kicker,
+.hero-scene-hud.is-swapping .hero-scene-hud__title,
+.hero-scene-hud.is-swapping .hero-scene-hud__desc {
+  animation: heroHudSwap 0.36s var(--ease-out);
+}
+
+@keyframes heroHudSwap {
+  from {
+    opacity: 0.18;
+    transform: translate3d(0, 6px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
 }
 
 /* Post-Hero Magenta Ledge + Rising Curved Dome (Video Project 1 Transition) */
@@ -1672,7 +1773,7 @@ a {
   z-index: 8;
   height: 230vh;
   margin-top: -135px;
-  background: transparent;
+  background: linear-gradient(to bottom, transparent 0, transparent 16px, var(--bg) 64px, var(--bg) 100%);
 }
 
 .spaces-sticky {
@@ -1967,7 +2068,7 @@ a {
   }
 }
 
-/* Section 3b: Split-Photo Merge -> Expand -> ARCHITECTURE Sequence */
+/* Section 3b: Architecture Split-to-Fullscreen Showcase */
 .arch-seq {
   position: relative;
   height: 360vh;
@@ -2013,6 +2114,7 @@ a {
 }
 
 .arch-seq__full-img {
+  display: block;
   width: 100%;
   height: 100%;
   object-fit: cover;
@@ -2975,6 +3077,17 @@ a {
   text-shadow: 0 1px 6px rgba(28, 10, 20, 0.6);
 }
 
+.celebrations-accordion.is-js-driven .celebration-pane {
+  will-change: flex, height;
+  transition: box-shadow 0.4s ease;
+}
+
+.celebrations-accordion.is-js-driven .celebration-pane__media,
+.celebrations-accordion.is-js-driven .celebration-pane__strip-title,
+.celebrations-accordion.is-js-driven .celebration-pane__body {
+  transition: none;
+}
+
 /* Section 8b: Location & Interactive Google Map */
 .inline-map-link {
   color: var(--plum);
@@ -3054,41 +3167,58 @@ a {
 
 .location-map-wrap {
   position: relative;
+  display: flex;
+  flex-direction: column;
   border-radius: var(--radius-lg);
   overflow: hidden;
-  aspect-ratio: 16 / 11;
-  min-height: 320px;
+  min-height: 360px;
   background: var(--bg);
   border: 1px solid var(--border);
+  box-shadow: 0 12px 30px rgba(28, 10, 20, 0.06);
 }
 
 .location-map-wrap iframe {
   width: 100%;
-  height: 100%;
+  flex: 1 1 auto;
+  min-height: 312px;
   border: 0;
   display: block;
 }
 
 .map-pin-badge {
-  position: absolute;
-  left: 16px;
-  bottom: 16px;
-  display: inline-flex;
+  position: relative;
+  display: flex;
   align-items: center;
-  gap: 8px;
-  padding: 8px 14px;
-  border-radius: 999px;
+  justify-content: space-between;
+  gap: 10px;
+  width: 100%;
+  padding: 11px 16px;
   background: rgba(255, 255, 255, 0.94);
-  backdrop-filter: blur(8px);
+  border-top: 1px solid var(--border);
   color: var(--ink);
   font-size: 0.68rem;
   font-weight: 700;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.07em;
   text-transform: uppercase;
-  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.14);
+  text-decoration: none;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.map-pin-badge__loc {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+.map-pin-badge__cta {
+  flex-shrink: 0;
+  color: var(--plum);
+  font-weight: 700;
 }
 
 .map-pin-badge:hover {
+  background: #ffffff;
   color: var(--plum);
 }
 
@@ -3682,7 +3812,7 @@ a {
   .hero-split-left,
   .hero-split-right {
     text-align: center;
-    font-size: clamp(1.7rem, 6.2vw, 2.4rem);
+    font-size: clamp(1.55rem, 5.6vw, 2.2rem);
   }
 
   .hero-meta-right {
@@ -3715,11 +3845,11 @@ a {
   }
 
   .masthead-line__type {
-    font-size: clamp(2rem, 8.8vw, 3rem);
+    font-size: clamp(1.8rem, 7.8vw, 2.75rem);
   }
 
   .masthead-line__type--sub {
-    font-size: clamp(1.45rem, 6.4vw, 2.2rem);
+    font-size: clamp(1.35rem, 5.6vw, 2rem);
   }
 
   .masthead-script {
@@ -3760,6 +3890,8 @@ a {
   /* Scroll-driven sticky horizontal cards showcase on phone & tablet too */
   .spaces-runway {
     height: 220vh;
+    margin-top: -22vh;
+    margin-top: -22svh;
     padding: 0;
   }
 
@@ -3954,8 +4086,8 @@ a {
   }
 
   .dome-center-stage {
-    padding-top: clamp(134px, 16.5vh, 170px);
-    gap: 12px;
+    padding-top: clamp(128px, 16.5svh, 174px);
+    gap: clamp(10px, 1.8svh, 15px);
   }
 
   .dome-hairline {
@@ -4027,7 +4159,8 @@ a {
   }
 
   .brand__name {
-    font-size: 0.92rem;
+    font-size: 0.84rem;
+    white-space: nowrap;
   }
 
   .navbar__actions {
@@ -4057,7 +4190,7 @@ a {
 
   .hero-split-left,
   .hero-split-right {
-    font-size: clamp(1.55rem, 6.5vw, 2.15rem);
+    font-size: clamp(1.42rem, 5.6vw, 1.95rem);
   }
 
   .hero-split-right {
@@ -4122,11 +4255,11 @@ a {
   }
 
   .masthead-line__type {
-    font-size: clamp(1.95rem, 10vw, 2.8rem);
+    font-size: clamp(1.62rem, 7.9vw, 2.55rem);
   }
 
   .masthead-line__type--sub {
-    font-size: clamp(1.35rem, 6.6vw, 2rem);
+    font-size: clamp(1.25rem, 5.8vw, 1.85rem);
     letter-spacing: 0.12em;
   }
 
@@ -4173,6 +4306,33 @@ a {
     justify-content: center;
   }
 
+  .hero-scene-hud {
+    bottom: max(16px, env(safe-area-inset-bottom));
+    padding: 11px 14px 12px;
+    border-radius: 16px;
+  }
+
+  .hero-scene-hud__kicker {
+    font-size: 0.58rem;
+    letter-spacing: 0.12em;
+  }
+
+  .hero-scene-hud__bars span {
+    width: 12px;
+  }
+
+  .hero-scene-hud__bars span.is-active {
+    width: 22px;
+  }
+
+  .hero-scene-hud__title {
+    font-size: 1.04rem;
+  }
+
+  .hero-scene-hud__desc {
+    font-size: 0.72rem;
+  }
+
   .dome-location-title {
     font-size: clamp(1.85rem, 8.6vw, 2.55rem);
   }
@@ -4200,12 +4360,13 @@ a {
   }
 
   .spaces-runway {
-    margin-top: -228px;
+    margin-top: -25vh;
+    margin-top: -25svh;
     padding: 0;
   }
 
   .spaces-sticky {
-    padding: 66px 0 16px;
+    padding: 64px 0 16px;
   }
 
   .spaces-rail {
@@ -4402,8 +4563,19 @@ a {
   }
 
   .location-map-wrap {
-    min-height: 240px;
-    aspect-ratio: 4 / 3;
+    min-height: 0;
+  }
+
+  .location-map-wrap iframe {
+    flex: none;
+    height: 260px;
+    min-height: 260px;
+  }
+
+  .map-pin-badge {
+    padding: 10px 14px;
+    font-size: 0.62rem;
+    letter-spacing: 0.05em;
   }
 
   .footer {
@@ -4506,8 +4678,19 @@ a {
 }
 
 @media (max-height: 700px) and (max-width: 980px) {
+  .dome-center-stage {
+    padding-top: clamp(94px, 13.5svh, 118px);
+    gap: 8px;
+  }
+
+  .dome-preview-card {
+    width: min(304px, 84vw);
+    aspect-ratio: 16 / 10;
+  }
+
   .spaces-runway {
-    margin-top: -115px;
+    margin-top: -22vh;
+    margin-top: -22svh;
   }
 
   .hero-initial-ui {

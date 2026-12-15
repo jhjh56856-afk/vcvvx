@@ -3,176 +3,194 @@
 
   const SPACES = [
     {
-      id: 'grand-hall',
+      id: 'velvet-chandelier',
       category: 'stage',
       badge: 'UP TO 500+ GUESTS',
-      kicker: 'MAIN BANQUET',
-      title: 'Grand Coffered Hall',
-      portrait: './4%20Seasons%20saari%20images%20zip/phone/01-hero-hall-phone.jpg',
-      landscape: './4%20Seasons%20saari%20images%20zip/desktop/01-hero-hall.jpg',
-      desc: 'Expansive pillar-free hall beneath warm recessed gold ceiling coffers, framed with plush teal velvet sofas, crisp round dining tables, and a sweeping red carpet aisle.',
-      meta: 'Capacity: 150–500+ guests · Centralized AC · Full stage visibility'
+      kicker: 'INDOOR DRAPERY & LIGHTING',
+      title: 'Velvet & Chandelier Hall',
+      portrait: './part-1-instagram-photos/instagram/photos/001_2026-06-22_DZ47sUiH9rJ.jpg',
+      landscape: './part-1-instagram-photos/instagram/photos/001_2026-06-22_DZ47sUiH9rJ.jpg',
+      pos: 'center 26%',
+      desc: 'Rich pleated crimson velvet ceiling drapes crowned with warm crystal chandeliers create an opulent indoor sanctuary for sangeet nights, receptions, and ceremonies.',
+      meta: 'Capacity: 150–500+ guests · Crimson drapery · Crystal chandeliers'
     },
     {
-      id: 'night-entry',
+      id: 'lantern-tunnel',
       category: 'arrival',
       badge: 'EVENING LIGHTING',
-      kicker: 'ARRIVAL FACADE',
-      title: 'Illuminated Night Entry',
-      portrait: './4%20Seasons%20saari%20images%20zip/phone/02-entrance-night-phone.jpg',
-      landscape: './4%20Seasons%20saari%20images%20zip/desktop/02-entrance-night.jpg',
-      desc: 'Warm fairy lights, floral rose-and-marigold arch pillars, red carpet steps, and etched jali glass doors create a memorable evening arrival for baraat and VIP welcomes.',
-      meta: 'Evening ambiance · Grand portico · Red carpet welcome'
+      kicker: 'ARRIVAL CORRIDOR',
+      title: 'Geometric Lantern Tunnel',
+      portrait: './part-1-instagram-photos/instagram/photos/023_2023-02-11_Coh1AZWoYqy.jpg',
+      landscape: './part-1-instagram-photos/instagram/photos/023_2023-02-11_Coh1AZWoYqy.jpg',
+      pos: 'center center',
+      desc: 'Warm suspended fairy-light orbs, glowing candle shelves, fresh floral borders, and a sweeping chevron welcome runner orchestrate an unforgettable baraat arrival.',
+      meta: 'Evening ambiance · Candlelit corridor · Grand VIP welcome'
     },
     {
-      id: 'wedding-stage',
+      id: 'starlight-canopy',
       category: 'stage',
-      badge: 'CUSTOM FLORALS',
-      kicker: 'CEREMONY FOCAL POINT',
-      title: 'Royal Carved Mandap Stage',
-      portrait: './4%20Seasons%20saari%20images%20zip/phone/03-wedding-stage-phone.jpg',
-      landscape: './4%20Seasons%20saari%20images%20zip/desktop/03-wedding-stage.jpg',
-      desc: 'Ornate gold arch backdrops dressed in fresh blush roses, marigold borders, warm curtain fairy lights, and a sculpted royal sofa elevated for crystal-clear photography.',
-      meta: 'Elevated stage · Warm pin-spots · Floral customization'
+      badge: 'OPEN-AIR GALA',
+      kicker: 'EVENING CANOPY',
+      title: 'Starlight Canopy Lawn',
+      portrait: './part-1-instagram-photos/instagram/photos/024_2023-02-11_Coh09wrIcp0.jpg',
+      landscape: './part-1-instagram-photos/instagram/photos/024_2023-02-11_Coh09wrIcp0.jpg',
+      pos: 'center center',
+      desc: 'Hundreds of cascading golden fairy-light strings stretched overhead across the main evening lawn lead guests directly toward the illuminated celebration stage.',
+      meta: '500+ guest lawn · Overhead starlight canopy · Warm pin-spots'
     },
     {
-      id: 'buffet-pavilion',
+      id: 'timber-dining',
       category: 'dining',
-      badge: 'LIVE COUNTERS',
-      kicker: 'HOSPITALITY & FEAST',
-      title: 'Royal Buffet Pavilion',
-      portrait: './4%20Seasons%20saari%20images%20zip/phone/04-buffet-phone.jpg',
-      landscape: './4%20Seasons%20saari%20images%20zip/desktop/04-buffet.jpg',
-      desc: 'Generous chafing stations and live bread & chaat counters dressed in embroidered brocade and marigold garlands, positioned for smooth guest flow without crowding.',
-      meta: 'Dual-lane service · Live tawa & tandoor · Brass accents'
+      badge: 'WARM PAVILION',
+      kicker: 'BANQUET SEATING',
+      title: 'Carved Timber Pavilion',
+      portrait: './part-1-instagram-photos/instagram/photos/095_2019-05-27_Bx-JTT6BZv7.jpg',
+      landscape: './part-1-instagram-photos/instagram/photos/095_2019-05-27_Bx-JTT6BZv7.jpg',
+      pos: 'center center',
+      desc: 'Open-sided verandah furnished with carved wooden-and-rattan chairs, marble-top banquet tables, woven ceiling lighting, and palm views for relaxed hospitality.',
+      meta: 'Covered verandah · Formal sit-down dining · Palm perimeter'
     },
     {
-      id: 'birthday-arch',
-      category: 'stage',
-      badge: 'FAMILY MILESTONES',
-      kicker: 'PARTY STYLING',
-      title: 'Milestone Balloon Arch',
-      portrait: './4%20Seasons%20saari%20images%20zip/phone/05-birthday-family-phone.jpg',
-      landscape: './4%20Seasons%20saari%20images%20zip/desktop/05-birthday-family.jpg',
-      desc: 'Playful pastel-pink and metallic-gold balloon arches paired with tiered floral cake tables, fairy-lit dessert displays, and comfortable family sofa clusters.',
-      meta: 'Ideal for 80–300 guests · Custom theme arches · Kid-friendly'
-    },
-    {
-      id: 'day-portico',
+      id: 'fountain-verandah',
       category: 'arrival',
       badge: 'DAYLIGHT VENUE',
-      kicker: 'MORNING PHERE & ARRIVAL',
-      title: 'Sunlit Bougainvillea Portico',
-      portrait: './4%20Seasons%20saari%20images%20zip/phone/06-exterior-day-phone.jpg',
-      landscape: './4%20Seasons%20saari%20images%20zip/desktop/06-exterior-day.jpg',
-      desc: 'Ivory classical architecture framed by vibrant magenta bougainvillea and marigold festoons—designed for bright daytime weddings, haldi welcomes, and courtyard portraits.',
-      meta: 'Natural daylight · Covered portico · Valet drop-off'
+      kicker: 'COURTYARD FOUNTAIN',
+      title: 'Fountain Verandah Lawn',
+      portrait: './part-1-instagram-photos/instagram/photos/096_2019-05-27_Bx-Ig5OhjSh.jpg',
+      landscape: './part-1-instagram-photos/instagram/photos/096_2019-05-27_Bx-Ig5OhjSh.jpg',
+      pos: 'center 52%',
+      desc: 'A sculpted three-tier white marble fountain rises on manicured grass before the stone-pillared verandah—crafted for bright haldi welcomes and twilight receptions.',
+      meta: 'Natural daylight · Covered verandah · Sculpted lawn fountain'
     },
     {
-      id: 'table-setting',
+      id: 'garden-gazebo',
       category: 'dining',
-      badge: 'GOLD & CRYSTAL',
-      kicker: 'BANQUET SEATING',
-      title: 'Draped Round Tableware',
-      portrait: './4%20Seasons%20saari%20images%20zip/phone/07-table-setting-phone.jpg',
-      landscape: './4%20Seasons%20saari%20images%20zip/desktop/07-table-setting.jpg',
-      desc: 'Ivory linens, engraved gold charger plates, faceted crystal goblets, and fresh pink-rose & marigold centerpieces curated for formal sit-down dining.',
-      meta: '8–10 guests per table · VIP sofa clusters · Dedicated servers'
+      badge: 'GAZEBO LOUNGE',
+      kicker: 'GARDEN PAVILION',
+      title: 'Illuminated Garden Gazebo',
+      portrait: './part-1-instagram-photos/instagram/photos/087_2019-06-06_ByX6CDGhKpI.jpg',
+      landscape: './part-1-instagram-photos/instagram/photos/086_2019-06-20_By9Zp11BdFF.jpg',
+      pos: 'center center',
+      desc: 'An open stone garden pavilion nestled beneath mature canopy trees, glowing warmly after dusk for live chaat stations, cocktail conversations, and family seating.',
+      meta: 'Day-to-night lawn · Open-air pavilion · Cozy lounge seating'
     },
     {
-      id: 'brass-feast',
-      category: 'dining',
-      badge: 'CHEF CURATED',
-      kicker: 'CULINARY CRAFT',
-      title: 'Brass-Ware Royal Thali',
-      portrait: './4%20Seasons%20saari%20images%20zip/phone/08-dining-closeup-phone.jpg',
-      landscape: './4%20Seasons%20saari%20images%20zip/desktop/08-dining-closeup.jpg',
-      desc: 'Slow-simmered paneer & makhani gravies, blistered garlic naan, chilled kesar-pista lassi, and aromatic raita served hot in traditional brass bowls.',
-      meta: '100% pure veg & Jain options · Custom tasting prior to booking'
-    },
-    {
-      id: 'aisle-view',
-      category: 'stage',
+      id: 'blossom-promenade',
+      category: 'arrival',
       badge: 'SIGNATURE WALK',
-      kicker: 'ARCHITECTURAL AXIS',
-      title: 'Red Carpet Ceremonial Aisle',
-      portrait: './4%20Seasons%20saari%20images%20zip/phone/09-aisle-portrait-phone.jpg',
-      landscape: './4%20Seasons%20saari%20images%20zip/desktop/09-aisle-portrait.jpg',
-      desc: 'A straight ceremonial spine from the carved glass doors directly to the golden stage—built for grand bridal entries and unobstructed blessing views.',
-      meta: 'Clear sightlines · Acoustic balance · Ambient warm dimming'
+      kicker: 'FLORAL BRIDGE',
+      title: 'Blossom Gate Promenade',
+      portrait: './part-1-instagram-photos/instagram/photos/093_2019-05-28_Bx_4F-EB8dr.jpg',
+      landscape: './part-1-instagram-photos/instagram/photos/093_2019-05-28_Bx_4F-EB8dr.jpg',
+      pos: 'center center',
+      desc: 'Crisp white illuminated railings bordered with seasonal blossoms guide wedding processions straight toward the carved stone welcome archway gates.',
+      meta: 'Symmetrical promenade · Illuminated borders · Floral welcome walk'
+    },
+    {
+      id: 'waterfront-deck',
+      category: 'dining',
+      badge: 'WATERSIDE VIEW',
+      kicker: 'SUNSET & TWILIGHT',
+      title: 'Waterside Sunset Promenade',
+      portrait: './part-1-instagram-photos/instagram/photos/085_2019-09-15_B2bceD6Aga-.jpg',
+      landscape: './part-1-instagram-photos/instagram/photos/088_2019-06-03_ByPcUyZhmJ_.jpg',
+      pos: 'center center',
+      desc: 'Tranquil reflective waters bordered by frangipani blooms and lit evening walkways offer a breezy scenic backdrop for dusk dining and live dessert counters.',
+      meta: 'Lakeside breeze · Sunset glow · Illuminated night reflection'
+    },
+    {
+      id: 'filigree-garden-walk',
+      category: 'stage',
+      badge: 'GARDEN SANCTUARY',
+      kicker: 'EVENING PATHWAY',
+      title: 'Jali Lantern Garden Walk',
+      portrait: './part-1-instagram-photos/instagram/photos/090_2019-05-31_ByIf9_GhBb8.jpg',
+      landscape: './part-1-instagram-photos/instagram/photos/090_2019-05-31_ByIf9_GhBb8.jpg',
+      pos: 'center center',
+      desc: 'Intricately carved jali bollard lanterns along the stone garden path frame warm twilight walks from reception lawns into evening celebration courts.',
+      meta: 'Filigree lantern bollards · Stone path · Evening lawn access'
     }
   ];
 
   const ROUTE_PRESETS = [
-    { code: 'WED', sub: 'Royal Mandap & Stage', seats: '500+' },
-    { code: 'REC', sub: 'Evening Gala & Lounge', seats: '450' },
-    { code: 'BDY', sub: 'Balloon Arch & Cake Lawn', seats: '250' },
-    { code: 'FST', sub: 'Brass Buffet & Dining', seats: '350' }
+    { code: 'WED', sub: 'The Milestone & Lawn', seats: '1,500+' },
+    { code: 'REC', sub: 'Evening Gala & Lounge', seats: '800+' },
+    { code: 'BDY', sub: 'The Island & Gazebo', seats: '450' },
+    { code: 'FST', sub: 'Timber Pavilion & Dining', seats: '500+' }
   ];
 
   const CELEBRATION_PANES = [
     {
-      badge: '4 SEASONS ARRIVAL',
-      title: 'The Fairyland Portico',
-      img: './4%20Seasons%20saari%20images%20zip/desktop/02-entrance-night.jpg',
-      desc: 'Warm fairy lights, floral rose-and-marigold arch pillars, etched jali doors, and red carpet welcome steps set an unforgettable evening welcome.',
-      meta: 'Evening ambiance · Grand baraat portico · Red carpet arrival'
+      badge: 'VISHWANATH ARRIVAL',
+      title: 'Geometric Lantern Tunnel',
+      img: './part-1-instagram-photos/instagram/photos/023_2023-02-11_Coh1AZWoYqy.jpg',
+      pos: 'center center',
+      desc: 'Warm suspended fairy-light orbs, glowing candle shelves, fresh floral borders, and a sweeping chevron runner welcome baraat and VIP processions.',
+      meta: 'Grand baraat welcome · Orb lights & candle corridor'
     },
     {
-      badge: 'CEREMONY FOCAL POINT',
-      title: 'Carved Gold Mandap',
-      img: './4%20Seasons%20saari%20images%20zip/desktop/03-wedding-stage.jpg',
-      desc: 'Our signature stage pairs hand-finished gold arches with dense blush-rose garlands, warm fairy curtain lights, and plush bridal seating for cinematic photography.',
-      meta: 'Grand Stage · Up to 500+ guests · Custom floral palettes'
+      badge: 'INDOOR SANCTUARY',
+      title: 'Velvet & Chandelier Hall',
+      img: './part-1-instagram-photos/instagram/photos/001_2026-06-22_DZ47sUiH9rJ.jpg',
+      pos: 'center 26%',
+      desc: 'Rich pleated crimson velvet ceiling drapes paired with warm crystal chandeliers create an intimate, regal setting for sangeet nights and ceremonies.',
+      meta: 'Crimson canopy drapery · Up to 500+ guests'
     },
     {
-      badge: 'CHEF CURATED',
-      title: 'Royal Brass Feast',
-      img: './4%20Seasons%20saari%20images%20zip/desktop/08-dining-closeup.jpg',
-      desc: 'Slow-simmered paneer & makhani gravies, blistered garlic naan, festive chaat, and chilled kesar-pista lassi served hot in traditional brass bowls.',
-      meta: 'In-house kitchen · 100% pure veg & Jain dining · Custom tastings'
+      badge: 'OPEN-AIR GALA',
+      title: 'Starlight Canopy Lawn',
+      img: './part-1-instagram-photos/instagram/photos/024_2023-02-11_Coh09wrIcp0.jpg',
+      pos: 'center center',
+      desc: 'Hundreds of cascading golden fairy-light strings stretched overhead across the main evening lawn frame lively receptions under open skies.',
+      meta: 'Evening receptions & sangeet · Illuminated lawn'
     },
     {
       badge: 'HOSPITALITY & FEAST',
-      title: 'Buffet Pavilion',
-      img: './4%20Seasons%20saari%20images%20zip/desktop/04-buffet.jpg',
-      desc: 'Generous chafing stations and live bread & chaat counters dressed in embroidered brocade and marigold garlands, arranged for effortless guest flow.',
-      meta: 'Dual-lane service · Live tawa & tandoor counters · Zero crowding'
+      title: 'Carved Timber Pavilion',
+      img: './part-1-instagram-photos/instagram/photos/095_2019-05-27_Bx-JTT6BZv7.jpg',
+      pos: 'center center',
+      desc: 'Open-sided verandah dining with carved wooden-and-rattan chairs, marble tables, warm lighting, and green palm views for relaxed hospitality.',
+      meta: 'Covered verandah dining · Palm-lined seating'
     },
     {
       badge: 'DAYLIGHT VENUE',
-      title: 'Bougainvillea Courtyard',
-      img: './4%20Seasons%20saari%20images%20zip/desktop/06-exterior-day.jpg',
-      desc: 'Ivory classical architecture framed by vibrant magenta bougainvillea and marigold festoons—designed for bright daytime weddings and haldi welcomes.',
-      meta: 'Natural daylight · Covered portico · Valet drop-off'
+      title: 'Fountain Verandah Lawn',
+      img: './part-1-instagram-photos/instagram/photos/096_2019-05-27_Bx-Ig5OhjSh.jpg',
+      pos: 'center 52%',
+      desc: 'Three-tier white carved fountain centered on manicured lawns before the stone verandah—crafted for bright morning pheras, haldi, and golden-hour portraits.',
+      meta: 'Morning pheras & haldi · Golden-hour portico'
     },
     {
-      badge: 'GOLD & CRYSTAL',
-      title: 'Draped Tableware',
-      img: './4%20Seasons%20saari%20images%20zip/desktop/07-table-setting.jpg',
-      desc: 'Ivory linens, engraved gold charger plates, faceted crystal goblets, and fresh pink-rose & marigold centerpieces curated for formal sit-down dining.',
-      meta: '8–10 guests per table · VIP sofa clusters · Dedicated servers'
-    },
-    {
-      badge: 'FAMILY MILESTONES',
-      title: 'Birthday & Ring Galas',
-      img: './4%20Seasons%20saari%20images%20zip/desktop/05-birthday-family.jpg',
-      desc: 'Blush-and-gold balloon arches paired with tiered floral cake tables, fairy-lit dessert displays, and cozy family lounge clusters for milestone gatherings.',
-      meta: 'Family Lounge · 80 to 300 guests · Custom theme installations'
-    },
-    {
-      badge: 'MAIN BANQUET',
-      title: 'Grand Coffered Hall',
-      img: './4%20Seasons%20saari%20images%20zip/desktop/01-hero-hall.jpg',
-      desc: 'Expansive pillar-free centrally air-conditioned hall beneath recessed gold ceiling coffers, teal velvet sofas, round dining tables, and a sweeping red carpet aisle.',
-      meta: 'Capacity: 150–500+ guests · Full stage visibility · Centralized AC'
+      badge: 'LAWN LOUNGE',
+      title: 'Illuminated Garden Gazebo',
+      img: './part-1-instagram-photos/instagram/photos/086_2019-06-20_By9Zp11BdFF.jpg',
+      pos: 'center center',
+      desc: 'Open-air stone gazebo illuminated warmly beside sculpted statues and emerald lawns—ideal for live starters, lounge seating, and intimate family toasts.',
+      meta: 'Open-air cocktail pavilion · Sculpted greenery'
     },
     {
       badge: 'SIGNATURE WALK',
-      title: 'Red Carpet Aisle',
-      img: './4%20Seasons%20saari%20images%20zip/desktop/09-aisle-portrait.jpg',
-      desc: 'A straight ceremonial spine from the carved glass doors directly to the golden stage—built for grand bridal entries and unobstructed blessing views.',
-      meta: 'Clear sightlines · Acoustic balance · Ambient warm dimming'
+      title: 'Blossom Gate Promenade',
+      img: './part-1-instagram-photos/instagram/photos/093_2019-05-28_Bx_4F-EB8dr.jpg',
+      pos: 'center center',
+      desc: 'Symmetrical glowing white walkways lined with colourful floral planters guide guests smoothly through the stone welcome archway into celebration lawns.',
+      meta: 'Floral-bordered bridge · Grand evening entry'
+    },
+    {
+      badge: 'LAKESIDE AMBIANCE',
+      title: 'Waterside Night Deck',
+      img: './part-1-instagram-photos/instagram/photos/088_2019-06-03_ByPcUyZhmJ_.jpg',
+      pos: 'center center',
+      desc: 'Shimmering lakeside waters mirroring illuminated picket rails and grove lights create a tranquil twilight atmosphere for evening receptions and buffets.',
+      meta: 'Shimmering reflection · Breezy twilight setting'
+    },
+    {
+      badge: 'PORTRAIT SANCTUARY',
+      title: 'Canopy Grove & Lawn',
+      img: './part-1-instagram-photos/instagram/photos/094_2019-05-27_Bx-JeG7Bx9c.jpg',
+      pos: 'center center',
+      desc: 'Ornate white wrought-iron garden bench tucked beneath mature estate shade trees—providing calm sunlit frames for bridal portraits and family gatherings.',
+      meta: 'Mature shade trees · Timeless family portraits'
     }
   ];
 
@@ -195,7 +213,6 @@
   const heroRunway = document.getElementById('hero');
   const heroMediaLayer = document.getElementById('heroMediaLayer');
   const heroCanvas = document.getElementById('heroCanvas');
-  const heroCtx = heroCanvas ? heroCanvas.getContext('2d', { alpha: false }) : null;
   const heroVideoScrim = document.getElementById('heroVideoScrim');
   const heroMastheadScrim = document.getElementById('heroMastheadScrim');
   const heroMastheadUi = document.getElementById('heroMastheadUi');
@@ -207,6 +224,11 @@
   const heroSplitLeft = document.getElementById('heroSplitLeft');
   const heroSplitRight = document.getElementById('heroSplitRight');
   const heroExpandedUi = document.getElementById('heroExpandedUi');
+  const heroSceneHud = document.getElementById('heroSceneHud');
+  const heroSceneKicker = document.getElementById('heroSceneKicker');
+  const heroSceneTitle = document.getElementById('heroSceneTitle');
+  const heroSceneDesc = document.getElementById('heroSceneDesc');
+  const heroSceneBars = document.getElementById('heroSceneBars');
   const heroMagentaLedge = document.getElementById('heroMagentaLedge');
   const heroDomeCurtain = document.getElementById('heroDomeCurtain');
   const domeCenterStage = document.getElementById('domeCenterStage');
@@ -294,167 +316,261 @@
     }
   }, 3600);
 
-  // 60fps 1080p AI-HD Scroll-Driven WebP Frame Sequence Engine
-  const TOTAL_FRAMES = 596;
-  const FRAME_PREFIX = './4seasons-hero-frames-ai-hd/hero-frames/frames-ai-hd/frame_';
-  const frames = new Array(TOTAL_FRAMES).fill(null);
-  const frameRequested = new Array(TOTAL_FRAMES).fill(false);
+  // 60fps 1280x720 WebP Scroll-Driven Walkthrough Frame Sequence Engine (299 frames)
+  const TOTAL_FRAMES = 299;
+  const FRAME_PREFIX = './vishwanath-hero-frames-web/hero-frames-web/frame_';
+  const HERO_WALKTHROUGH_SECTIONS = [
+    {
+      maxFrame: 70,
+      kicker: '01 / 04 · PALACE STAGE FACADE',
+      title: 'Heritage Palace Backdrop & Stage',
+      desc: 'Two-story illuminated carved facade & main royal celebration stage'
+    },
+    {
+      maxFrame: 155,
+      kicker: '02 / 04 · GRAND ENTRY CANOPY',
+      title: 'Circular Floral Dome & Entry Passage',
+      desc: 'Hanging jasmine strings, brass bells & red carpet walkway'
+    },
+    {
+      maxFrame: 230,
+      kicker: '03 / 04 · LAWN & CEREMONIAL AISLE',
+      title: 'Garden Seating & Red Carpet Walk',
+      desc: 'Draped banquet seating framing the straight aisle toward stage'
+    },
+    {
+      maxFrame: 299,
+      kicker: '04 / 04 · CHANDELIER CORRIDOR',
+      title: 'Crystal Chandelier & Rose Tunnel',
+      desc: 'White rose floral arches & lotus-pillar chandelier walkway'
+    }
+  ];
+  let activeHeroSceneIdx = -1;
+  let lastHeroProgress = 0;
+  const heroSceneBarEls = heroSceneBars ? Array.from(heroSceneBars.querySelectorAll('span')) : [];
+
+  function updateHeroSceneHud(frameIdx, p) {
+    if (!heroSceneHud) return;
+    const fadeIn = easeInOutCubic(clamp((p - 0.16) / 0.05, 0, 1));
+    const fadeOut = 1 - easeInOutCubic(clamp((p - 0.615) / 0.045, 0, 1));
+    const hudOpacity = fadeIn * fadeOut;
+    heroSceneHud.style.opacity = hudOpacity.toFixed(3);
+    heroSceneHud.style.transform = `translate3d(-50%, ${lerp(16, 0, fadeIn).toFixed(1)}px, 0)`;
+
+    let nextIdx = HERO_WALKTHROUGH_SECTIONS.length - 1;
+    for (let i = 0; i < HERO_WALKTHROUGH_SECTIONS.length; i++) {
+      if (frameIdx <= HERO_WALKTHROUGH_SECTIONS[i].maxFrame) {
+        nextIdx = i;
+        break;
+      }
+    }
+
+    if (nextIdx !== activeHeroSceneIdx) {
+      activeHeroSceneIdx = nextIdx;
+      const scene = HERO_WALKTHROUGH_SECTIONS[nextIdx];
+      if (heroSceneKicker) heroSceneKicker.textContent = scene.kicker;
+      if (heroSceneTitle) heroSceneTitle.textContent = scene.title;
+      if (heroSceneDesc) heroSceneDesc.textContent = scene.desc;
+      heroSceneBarEls.forEach((bar, idx) => bar.classList.toggle('is-active', idx === nextIdx));
+      if (!prefersReducedMotion) {
+        heroSceneHud.classList.remove('is-swapping');
+        void heroSceneHud.offsetWidth;
+        heroSceneHud.classList.add('is-swapping');
+      }
+    }
+  }
+
   const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  let targetFrameFloat = 0;
-  let currentFrameFloat = 0;
-  let lastDrawnIdx = -1;
-  let canvasW = 0;
-  let canvasH = 0;
-  let lerpLoopActive = false;
-
-  function resizeHeroCanvas() {
-    if (!heroCanvas || !heroMediaLayer) return;
-    const rect = heroMediaLayer.getBoundingClientRect();
-    const dpr = Math.min(window.devicePixelRatio || 1, 2);
-    const w = Math.max(1, Math.round(rect.width * dpr));
-    const h = Math.max(1, Math.round(rect.height * dpr));
-    if (w !== canvasW || h !== canvasH) {
-      canvasW = w;
-      canvasH = h;
-      heroCanvas.width = w;
-      heroCanvas.height = h;
-      lastDrawnIdx = -1;
-      drawCanvasFrame(Math.round(currentFrameFloat));
-    }
-  }
-
-  function findReadyFrame(targetIdx) {
-    const clamped = clamp(targetIdx, 0, TOTAL_FRAMES - 1);
-    const exact = frames[clamped];
-    if (exact && exact.complete && exact.naturalWidth > 0) return exact;
-    for (let offset = 1; offset < TOTAL_FRAMES; offset++) {
-      const fwd = clamped + offset;
-      if (fwd < TOTAL_FRAMES && frames[fwd]?.complete && frames[fwd].naturalWidth > 0) {
-        return frames[fwd];
-      }
-      const bwd = clamped - offset;
-      if (bwd >= 0 && frames[bwd]?.complete && frames[bwd].naturalWidth > 0) {
-        return frames[bwd];
-      }
-    }
-    return null;
-  }
-
-  function drawCanvasFrame(idx) {
-    if (!heroCtx || !canvasW || !canvasH) return;
-    const img = findReadyFrame(idx);
-    if (!img) return;
-    const imgIndex = frames.indexOf(img);
-    if (imgIndex === lastDrawnIdx && lastDrawnIdx !== -1) return;
-    lastDrawnIdx = imgIndex;
-
+  function drawImageCover(ctx, cw, ch, img) {
     const iw = img.naturalWidth;
     const ih = img.naturalHeight;
+    if (!iw || !ih) return;
     const imgRatio = iw / ih;
-    const cRatio = canvasW / canvasH;
+    const cRatio = cw / ch;
     let dw, dh, dx, dy;
     if (cRatio > imgRatio) {
-      dw = canvasW;
-      dh = canvasW / imgRatio;
+      dw = cw;
+      dh = cw / imgRatio;
       dx = 0;
-      dy = (canvasH - dh) / 2;
+      dy = (ch - dh) / 2;
     } else {
-      dh = canvasH;
-      dw = canvasH * imgRatio;
-      dx = (canvasW - dw) / 2;
+      dh = ch;
+      dw = ch * imgRatio;
+      dx = (cw - dw) / 2;
       dy = 0;
     }
-    heroCtx.drawImage(img, dx, dy, dw, dh);
+    ctx.drawImage(img, dx, dy, dw, dh);
   }
 
-  function loadSingleFrame(idx) {
-    if (idx < 0 || idx >= TOTAL_FRAMES || frameRequested[idx]) {
-      return Promise.resolve();
-    }
-    frameRequested[idx] = true;
-    return new Promise((resolve) => {
-      const img = new Image();
-      img.decoding = 'async';
-      img.onload = () => {
-        frames[idx] = img;
-        if (idx === 0 || Math.abs(idx - Math.round(currentFrameFloat)) <= 2) {
-          lastDrawnIdx = -1;
-          drawCanvasFrame(Math.round(currentFrameFloat));
+  /**
+   * Reusable scroll-driven WebP image sequence renderer with keyframe preloading and lerp smoothing.
+   */
+  function createFrameSequence({ total, prefix, canvas, getRect, lerpFactor = 0.08, onDraw }) {
+    const ctx = canvas ? canvas.getContext('2d', { alpha: false }) : null;
+    const seqFrames = new Array(total).fill(null);
+    const requested = new Array(total).fill(false);
+    let targetFloat = 0;
+    let currentFloat = 0;
+    let lastDrawn = -1;
+    let cw = 0;
+    let ch = 0;
+    let rafActive = false;
+    let preloadStarted = false;
+
+    function findReady(idx) {
+      const clamped = clamp(idx, 0, total - 1);
+      const exact = seqFrames[clamped];
+      if (exact && exact.complete && exact.naturalWidth > 0) return exact;
+      for (let offset = 1; offset < total; offset++) {
+        const fwd = clamped + offset;
+        if (fwd < total && seqFrames[fwd]?.complete && seqFrames[fwd].naturalWidth > 0) {
+          return seqFrames[fwd];
         }
-        resolve();
-      };
-      img.onerror = () => resolve();
-      img.src = `${FRAME_PREFIX}${String(idx + 1).padStart(4, '0')}.webp`;
-    });
-  }
+        const bwd = clamped - offset;
+        if (bwd >= 0 && seqFrames[bwd]?.complete && seqFrames[bwd].naturalWidth > 0) {
+          return seqFrames[bwd];
+        }
+      }
+      return null;
+    }
 
-  async function runQueue(indices, concurrency) {
-    let cursor = 0;
-    async function worker() {
-      while (cursor < indices.length) {
-        const nextIdx = indices[cursor++];
-        await loadSingleFrame(nextIdx);
+    function draw(idx) {
+      if (!ctx || !cw || !ch) return;
+      const img = findReady(idx);
+      if (!img) return;
+      const imgIdx = seqFrames.indexOf(img);
+      if (imgIdx !== lastDrawn || lastDrawn === -1) {
+        lastDrawn = imgIdx;
+        drawImageCover(ctx, cw, ch, img);
+      }
+      if (onDraw) onDraw(Math.round(currentFloat));
+    }
+
+    function resize() {
+      if (!canvas) return;
+      const rect = getRect();
+      if (!rect) return;
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      const w = Math.max(1, Math.round(rect.width * dpr));
+      const h = Math.max(1, Math.round(rect.height * dpr));
+      if (w !== cw || h !== ch) {
+        cw = w;
+        ch = h;
+        canvas.width = w;
+        canvas.height = h;
+        lastDrawn = -1;
+        draw(Math.round(currentFloat));
       }
     }
-    const workers = Array.from({ length: Math.min(concurrency, indices.length) }, worker);
-    await Promise.all(workers);
-  }
 
-  async function preloadHeroFrames() {
-    const isMobileOrLowMem =
-      window.innerWidth < 768 || (navigator.deviceMemory && navigator.deviceMemory < 4);
-
-    // Pass 1: First frame, end frame, opening frames, plus coarse keyframes across full walkthrough
-    const pass1 = [0, TOTAL_FRAMES - 1];
-    for (let i = 1; i < 24; i++) pass1.push(i);
-    for (let i = 36; i < TOTAL_FRAMES; i += 12) pass1.push(i);
-    await runQueue(pass1, 8);
-
-    // Pass 2: Stride-2 (desktop 30fps) or stride-3 (mobile memory-safe 1080p HD)
-    const pass2Step = isMobileOrLowMem ? 3 : 2;
-    const pass2 = [];
-    for (let i = 0; i < TOTAL_FRAMES; i += pass2Step) {
-      if (!frameRequested[i]) pass2.push(i);
+    function loadSingle(idx) {
+      if (idx < 0 || idx >= total || requested[idx]) return Promise.resolve();
+      requested[idx] = true;
+      return new Promise((resolve) => {
+        const img = new Image();
+        img.decoding = 'async';
+        img.onload = () => {
+          seqFrames[idx] = img;
+          if (idx === 0 || Math.abs(idx - Math.round(currentFloat)) <= 2) {
+            lastDrawn = -1;
+            draw(Math.round(currentFloat));
+          }
+          resolve();
+        };
+        img.onerror = () => resolve();
+        img.src = `${prefix}${String(idx + 1).padStart(4, '0')}.webp`;
+      });
     }
-    await runQueue(pass2, 6);
 
-    // Pass 3: Fill odd frames on high-memory desktop devices for full 60fps 1080p
-    const highMemDesktop =
-      window.innerWidth >= 1024 && (!navigator.deviceMemory || navigator.deviceMemory >= 8);
-    if (highMemDesktop) {
-      const pass3 = [];
-      for (let i = 1; i < TOTAL_FRAMES; i += 2) {
-        if (!frameRequested[i]) pass3.push(i);
+    async function runQueue(indices, concurrency) {
+      let cursor = 0;
+      async function worker() {
+        while (cursor < indices.length) {
+          const nextIdx = indices[cursor++];
+          await loadSingle(nextIdx);
+        }
       }
-      await runQueue(pass3, 3);
+      await Promise.all(
+        Array.from({ length: Math.min(concurrency, indices.length) }, worker)
+      );
     }
+
+    async function preload(onPass1Done) {
+      if (preloadStarted) return;
+      preloadStarted = true;
+      const isLowMem = navigator.deviceMemory && navigator.deviceMemory < 4;
+
+      const pass1 = [0, total - 1];
+      for (let i = 1; i < Math.min(20, total); i++) pass1.push(i);
+      for (let i = 24; i < total; i += 8) pass1.push(i);
+      await runQueue(pass1, 8);
+      if (onPass1Done) onPass1Done();
+
+      const pass2Step = isLowMem ? 3 : 2;
+      const pass2 = [];
+      for (let i = 0; i < total; i += pass2Step) {
+        if (!requested[i]) pass2.push(i);
+      }
+      await runQueue(pass2, 6);
+
+      if (!isLowMem) {
+        const pass3 = [];
+        for (let i = 1; i < total; i += 2) {
+          if (!requested[i]) pass3.push(i);
+        }
+        await runQueue(pass3, 4);
+      }
+    }
+
+    function stepLerp() {
+      if (prefersReducedMotion) {
+        currentFloat = targetFloat;
+        draw(Math.round(currentFloat));
+        rafActive = false;
+        return;
+      }
+      const diff = targetFloat - currentFloat;
+      if (Math.abs(diff) <= 0.03) {
+        currentFloat = targetFloat;
+        draw(Math.round(currentFloat));
+        rafActive = false;
+        return;
+      }
+      currentFloat += diff * lerpFactor;
+      draw(Math.round(currentFloat));
+      requestAnimationFrame(stepLerp);
+    }
+
+    function setProgress(norm) {
+      targetFloat = clamp(norm, 0, 1) * (total - 1);
+      if (!rafActive) {
+        rafActive = true;
+        requestAnimationFrame(stepLerp);
+      }
+    }
+
+    return {
+      frames: seqFrames,
+      resize,
+      loadFirst: () => loadSingle(0),
+      preload,
+      setProgress,
+      getCurrentIdx: () => Math.round(currentFloat)
+    };
   }
 
-  function stepFrameLerp() {
-    if (prefersReducedMotion) {
-      currentFrameFloat = targetFrameFloat;
-      drawCanvasFrame(Math.round(currentFrameFloat));
-      lerpLoopActive = false;
-      return;
-    }
-    const diff = targetFrameFloat - currentFrameFloat;
-    if (Math.abs(diff) <= 0.03) {
-      currentFrameFloat = targetFrameFloat;
-      drawCanvasFrame(Math.round(currentFrameFloat));
-      lerpLoopActive = false;
-      return;
-    }
-    currentFrameFloat += diff * 0.08;
-    drawCanvasFrame(Math.round(currentFrameFloat));
-    requestAnimationFrame(stepFrameLerp);
-  }
+  const heroSeq = createFrameSequence({
+    total: TOTAL_FRAMES,
+    prefix: FRAME_PREFIX,
+    canvas: heroCanvas,
+    getRect: () => heroMediaLayer?.getBoundingClientRect(),
+    lerpFactor: 0.08,
+    onDraw: (frameIdx) => updateHeroSceneHud(frameIdx, lastHeroProgress)
+  });
 
-  function startLerpLoop() {
-    if (!lerpLoopActive) {
-      lerpLoopActive = true;
-      requestAnimationFrame(stepFrameLerp);
-    }
+  function resizeHeroCanvas() {
+    heroSeq.resize();
   }
 
   // Scroll-Driven Hero Portal + Spaces Rail
@@ -538,17 +654,18 @@
 
     heroMediaLayer.style.clipPath = `inset(${top.toFixed(1)}px ${right.toFixed(1)}px ${bottom.toFixed(1)}px ${left.toFixed(1)}px round ${radius.toFixed(1)}px)`;
 
-    // Map scroll progress (p=0.19 -> p=0.68) to frame 0..595 with lerp smoothing
+    // Map scroll progress (p=0.19 -> p=0.68) to frame 0..298 with lerp smoothing
+    lastHeroProgress = p;
     const flyP = clamp((p - 0.19) / 0.49, 0, 1);
-    targetFrameFloat = flyP * (TOTAL_FRAMES - 1);
-    startLerpLoop();
+    heroSeq.setProgress(flyP);
+    updateHeroSceneHud(heroSeq.getCurrentIdx(), p);
 
-    // Frame the full "4 SEASONS" marquee sign + lit portico doorway cleanly inside closed portal, then expand to 1:1
+    // Frame the illuminated palace arch facade cleanly inside closed portal, then expand to 1:1
     if (heroCanvas) {
       const isPortrait = sw < sh;
       const scaleT = Math.min(1, expandT * 1.35);
-      const minScale = isPortrait ? clamp((w0 + 24) / Math.max(1, sw), 0.68, 0.76) : 0.68;
-      const portalBiasPct = isPortrait ? clamp(((cy - sh * 0.5) / sh) * 100 - 5.2, -16, 4) : 2.6;
+      const minScale = isPortrait ? clamp((w0 + 24) / Math.max(1, sw), 0.66, 0.75) : 0.72;
+      const portalBiasPct = isPortrait ? clamp(((cy - sh * 0.5) / sh) * 100 - 4.0, -14, -1) : -4.2;
       const canvasScale = lerp(minScale, 1, scaleT);
       const canvasShiftY = lerp(portalBiasPct, 0, scaleT);
       heroCanvas.style.transform = `translate3d(0, ${canvasShiftY.toFixed(2)}%, 0) scale(${canvasScale.toFixed(4)})`;
@@ -567,7 +684,7 @@
     portalFrame.style.opacity = clamp(1 - (expandT - 0.7) / 0.3, 0, 1).toFixed(3);
     portalFrame.style.transform = 'translate(-50%, -50%)';
 
-    // Fullscreen Entry Display Masthead ("4 SEASONS / BANQUET HALL / Patna") enters cleanly as portal opens,
+    // Fullscreen Entry Display Masthead ("VISHWANATH / THE FARMS / Patna") enters cleanly as portal opens,
     // holds over the facade, and rises up off the top edge as soon as the walkthrough scene begins
     const mastIn = easeInOutCubic(clamp((p - 0.09) / 0.06, 0, 1));
     const mastOut = easeInOutCubic(clamp((p - 0.19) / 0.14, 0, 1));
@@ -588,7 +705,7 @@
     }
 
     // Stage Arrival Overlay ("Where Patna Celebrates" + Call Button) rises cleanly and fades before dome covers it
-    const revealIn = easeInOutCubic(clamp((p - 0.56) / 0.11, 0, 1));
+    const revealIn = easeInOutCubic(clamp((p - 0.61) / 0.08, 0, 1));
     const revealOut = 1 - clamp((p - 0.78) / 0.09, 0, 1);
     const stageOpacity = revealIn * revealOut;
     heroVideoScrim.style.opacity = revealIn.toFixed(3);
@@ -596,10 +713,18 @@
     heroExpandedUi.style.pointerEvents = stageOpacity > 0.55 ? 'auto' : 'none';
     heroExpandedUi.style.transform = `translate3d(0, ${lerp(28, 0, revealIn).toFixed(1)}px, 0)`;
 
-    // Post-Hero Magenta Ledge slides into bottom 15vh (Image 1)
+    // Post-Hero Magenta Ledge slides into bottom 15vh, then fades once cream dome covers it
     const ledgeT = easeInOutCubic(clamp((p - 0.65) / 0.08, 0, 1));
+    const ledgeFadeOut = 1 - clamp((p - 0.84) / 0.08, 0, 1);
     if (heroMagentaLedge) {
       heroMagentaLedge.style.transform = `translate3d(0, ${((1 - ledgeT) * 100).toFixed(2)}%, 0)`;
+      heroMagentaLedge.style.opacity = ledgeFadeOut.toFixed(3);
+    }
+
+    // Fade dark media layer once the cream dome seals full viewport so zero subpixel bleed occurs below
+    if (heroMediaLayer) {
+      const mediaFadeOut = 1 - clamp((p - 0.92) / 0.06, 0, 1);
+      heroMediaLayer.style.opacity = mediaFadeOut.toFixed(3);
     }
 
     // Curved Alabaster Dome rises from bottom center over hero (Images 1 -> 4)
@@ -648,71 +773,82 @@
     const stickyRect = archSticky.getBoundingClientRect();
     const sw = stickyRect.width || document.documentElement.clientWidth;
     const sh = stickyRect.height || vh;
+    const isCompact = sw <= 760;
+
     const boxRect = archSplitBox.getBoundingClientRect();
+    const boxW = Math.max(1, boxRect.width);
     const top0 = clamp(boxRect.top - stickyRect.top, 0, sh);
     const left0 = clamp(boxRect.left - stickyRect.left, 0, sw);
     const right0 = clamp(stickyRect.right - boxRect.right, 0, sw);
     const bottom0 = clamp(stickyRect.bottom - boxRect.bottom, 0, sh);
-    const midFromLeft = left0 + (sw - left0 - right0) / 2;
 
-    // Phase 1 & 2: Staggered halves align vertically (0 -> 0.24), then merge horizontally (0.24 -> 0.38)
-    const alignT = easeInOutCubic(clamp(p / 0.24, 0, 1));
-    const mergeT = easeInOutCubic(clamp((p - 0.24) / 0.14, 0, 1));
-    const maxYOffset = prefersReducedMotion ? 0 : sw <= 760 ? 20 : 40;
-    const offsetY = prefersReducedMotion ? 0 : lerp(maxYOffset, 0, alignT);
-    const offsetX = prefersReducedMotion ? 0 : lerp(6, 0, mergeT);
-
-    const inSplitPhase = p < 0.38 && !prefersReducedMotion;
-    if (archHalfLeft && archHalfRight) {
-      archHalfLeft.style.opacity = inSplitPhase ? '1' : '0';
-      archHalfRight.style.opacity = inSplitPhase ? '1' : '0';
-      if (inSplitPhase) {
-        archHalfLeft.style.clipPath = `inset(${top0.toFixed(1)}px ${(sw - midFromLeft).toFixed(1)}px ${bottom0.toFixed(1)}px ${left0.toFixed(1)}px)`;
-        archHalfLeft.style.transform = `translate3d(${(-offsetX).toFixed(1)}px, ${offsetY.toFixed(1)}px, 0)`;
-        archHalfRight.style.clipPath = `inset(${top0.toFixed(1)}px ${right0.toFixed(1)}px ${bottom0.toFixed(1)}px ${midFromLeft.toFixed(1)}px)`;
-        archHalfRight.style.transform = `translate3d(${offsetX.toFixed(1)}px, ${(-offsetY).toFixed(1)}px, 0)`;
-      }
-    }
-
-    // Phase 3: Merged framed photo expands cleanly to full 100vw x 100svh (0.38 -> 0.62)
+    // Phase 1 (0 -> 0.24): vertically align the two staggered split panes
+    const alignT = prefersReducedMotion ? 1 : easeInOutCubic(clamp(p / 0.24, 0, 1));
+    // Phase 2 (0.24 -> 0.38): close the center gap cleanly before full expansion
+    const mergeT = prefersReducedMotion
+      ? 1
+      : easeInOutCubic(clamp((p - 0.24) / 0.14, 0, 1));
+    // Phase 3 (0.38 -> 0.62): expand merged portico frame into fullscreen showcase
     const expandT = prefersReducedMotion
       ? 1
       : easeInOutCubic(clamp((p - 0.38) / 0.24, 0, 1));
-    archFullLayer.style.opacity = inSplitPhase ? '0' : '1';
+
+    const splitRadius = isCompact ? 14 : 18;
+    const staggerY = lerp(isCompact ? 22 : 44, 0, alignT);
+    const splitGap = lerp(isCompact ? 8 : 16, 0, mergeT);
+
+    if (archHalfLeft && archHalfRight) {
+      const halfCenterGap = lerp(2, 0, mergeT);
+      const halfWidthInset = boxW * 0.5 + halfCenterGap;
+      const showHalves = expandT < 0.02 && mergeT < 0.995;
+
+      archHalfLeft.style.opacity = showHalves ? '1' : '0';
+      archHalfRight.style.opacity = showHalves ? '1' : '0';
+
+      archHalfLeft.style.clipPath = `inset(${top0.toFixed(1)}px ${(right0 + halfWidthInset).toFixed(1)}px ${bottom0.toFixed(1)}px ${left0.toFixed(1)}px round ${splitRadius}px)`;
+      archHalfLeft.style.transform = `translate3d(${(-splitGap).toFixed(1)}px, ${staggerY.toFixed(1)}px, 0)`;
+
+      archHalfRight.style.clipPath = `inset(${top0.toFixed(1)}px ${right0.toFixed(1)}px ${bottom0.toFixed(1)}px ${(left0 + halfWidthInset).toFixed(1)}px round ${splitRadius}px)`;
+      archHalfRight.style.transform = `translate3d(${splitGap.toFixed(1)}px, ${(-staggerY).toFixed(1)}px, 0)`;
+    }
+
     const curTop = lerp(top0, 0, expandT);
     const curRight = lerp(right0, 0, expandT);
     const curBottom = lerp(bottom0, 0, expandT);
     const curLeft = lerp(left0, 0, expandT);
-    archFullLayer.style.clipPath = `inset(${curTop.toFixed(1)}px ${curRight.toFixed(1)}px ${curBottom.toFixed(1)}px ${curLeft.toFixed(1)}px)`;
+    const curRadius = lerp(splitRadius, 0, expandT);
 
-    // Fade out split-phase header/hint cleanly right as frame expands fullscreen (0.34 -> 0.48)
-    const splitOverlayOpacity = prefersReducedMotion ? 0 : clamp(1 - (p - 0.34) / 0.14, 0, 1);
+    archFullLayer.style.opacity = mergeT >= 0.995 || expandT > 0 ? '1' : '0';
+    archFullLayer.style.clipPath = `inset(${curTop.toFixed(1)}px ${curRight.toFixed(1)}px ${curBottom.toFixed(1)}px ${curLeft.toFixed(1)}px round ${curRadius.toFixed(1)}px)`;
+
+    const introFade = prefersReducedMotion
+      ? 0
+      : 1 - clamp((p - 0.34) / 0.14, 0, 1);
+
     if (archIntro) {
-      archIntro.style.opacity = splitOverlayOpacity.toFixed(3);
-      archIntro.style.transform = `translate3d(0, ${lerp(0, -18, 1 - splitOverlayOpacity).toFixed(1)}px, 0)`;
-    }
-    if (archHint) {
-      archHint.style.opacity = splitOverlayOpacity.toFixed(3);
+      archIntro.style.opacity = introFade.toFixed(3);
+      archIntro.style.transform = `translate3d(0, ${lerp(-22, 0, introFade).toFixed(1)}px, 0)`;
     }
 
-    // Phase 4: Top sky scrim + sweeping ARCHITECTURE title (0.56 -> 0.88)
-    if (archScrim) {
-      archScrim.style.opacity = clamp((p - 0.52) / 0.16, 0, 1).toFixed(3);
+    if (archHint) {
+      archHint.style.opacity = introFade.toFixed(3);
     }
+
+    if (archScrim) {
+      const scrimT = prefersReducedMotion ? 1 : clamp((p - 0.52) / 0.16, 0, 1);
+      archScrim.style.opacity = scrimT.toFixed(3);
+    }
+
     if (archTitle) {
-      const sweepT = easeInOutCubic(clamp((p - 0.56) / 0.18, 0, 1));
-      const liftT = easeInOutCubic(clamp((p - 0.74) / 0.14, 0, 1));
-      const fadeIn = clamp((p - 0.56) / 0.06, 0, 1);
-      const fadeOut = 1 - clamp((p - 0.80) / 0.08, 0, 1);
-      const titleOpacity = prefersReducedMotion ? 1 : fadeIn * fadeOut;
-      const clipRight = prefersReducedMotion ? 0 : lerp(100, 0, sweepT);
-      const liftY = prefersReducedMotion ? 0 : lerp(0, -140, liftT);
-      archTitle.style.opacity = titleOpacity.toFixed(3);
+      const sweepT = prefersReducedMotion ? 1 : easeInOutCubic(clamp((p - 0.56) / 0.32, 0, 1));
+      const fadeIn = prefersReducedMotion ? 1 : clamp((p - 0.56) / 0.08, 0, 1);
+      const clipRight = lerp(100, 0, sweepT);
+      const liftY = lerp(24, 0, sweepT);
+      archTitle.style.opacity = fadeIn.toFixed(3);
       archTitle.style.clipPath = `inset(0 ${clipRight.toFixed(1)}% 0 0)`;
       archTitle.style.transform = `translate3d(0, ${liftY.toFixed(1)}px, 0)`;
     }
 
-    // Phase 5: Bottom-left editorial copy reveal (0.78 -> 0.96)
     if (archCaption) {
       const capT = prefersReducedMotion
         ? 1
@@ -804,6 +940,9 @@
     resizeHeroCanvas();
     computeSpacesLayout();
     onScrollFrame();
+    if (celebrationAccordion) {
+      applyCelebrationCursor(smoothCelebrationCursor);
+    }
   });
 
   // Render Section 2: Spaces Cards
@@ -842,6 +981,7 @@
         openLightbox(
           items.map((item) => ({
             img: item.landscape,
+            pos: item.pos || 'center center',
             badge: item.badge,
             title: item.title,
             desc: item.desc,
@@ -978,35 +1118,35 @@
     const setups = [
       {
         badge: `${occasion.toUpperCase()} CORE`,
-        title: `${ambience} Main Hall Arrangement`,
+        title: `${ambience} Main Hall & Canopy Arrangement`,
         img:
           occasion === 'Birthday'
-            ? './4%20Seasons%20saari%20images%20zip/desktop/05-birthday-family.jpg'
-            : './4%20Seasons%20saari%20images%20zip/desktop/01-hero-hall.jpg',
-        desc: `Configured for ${guests} guests with ${roundTables} draped banquet rounds, teal VIP lounge clusters, and an unobstructed central red-carpet axis.`,
-        meta: `Includes floral stage + ${ambience.toLowerCase()} lighting`
+            ? './part-1-instagram-photos/instagram/photos/024_2023-02-11_Coh09wrIcp0.jpg'
+            : './part-1-instagram-photos/instagram/photos/001_2026-06-22_DZ47sUiH9rJ.jpg',
+        desc: `Configured for ${guests} guests with ${roundTables} draped banquet rounds, crystal chandelier or starlight lighting, and clear stage sightlines.`,
+        meta: `Includes velvet canopy or lawn lighting · ${ambience}`
       },
       {
         badge: 'STAGE & ENTRY',
         title:
           ambience === 'Daylight Portico'
-            ? 'Sunlit Bougainvillea Welcome & Mandap'
-            : 'Illuminated Portico & Carved Gold Stage',
+            ? 'Fountain Verandah Welcome & Courtyard'
+            : 'Geometric Lantern Tunnel & Illuminated Entry',
         img:
           ambience === 'Daylight Portico'
-            ? './4%20Seasons%20saari%20images%20zip/desktop/06-exterior-day.jpg'
-            : './4%20Seasons%20saari%20images%20zip/desktop/03-wedding-stage.jpg',
-        desc: `Dedicated welcome portico decorated in marigold garlands and roses, opening directly toward our elevated custom-lit ${occasion.toLowerCase()} stage.`,
-        meta: 'Valet arrival + floral photo backdrop included'
+            ? './part-1-instagram-photos/instagram/photos/096_2019-05-27_Bx-Ig5OhjSh.jpg'
+            : './part-1-instagram-photos/instagram/photos/023_2023-02-11_Coh1AZWoYqy.jpg',
+        desc: `Dedicated welcome corridor styled around our ${ambience.toLowerCase()} flow, opening smoothly onto your ${occasion.toLowerCase()} gathering lawns.`,
+        meta: 'Valet arrival + illuminated photo backdrop included'
       },
       {
         badge: `${dining.toUpperCase()} MENU`,
-        title: `${dining} Live Buffet & Brass Dining`,
+        title: `${dining} Timber Pavilion & Garden Dining`,
         img:
           guests > 300
-            ? './4%20Seasons%20saari%20images%20zip/desktop/04-buffet.jpg'
-            : './4%20Seasons%20saari%20images%20zip/desktop/08-dining-closeup.jpg',
-        desc: `Dual-lane live counters tailored for ${guests} plates under our ${dining} curation—from hot tandoori breads to traditional brass-bowl main courses.`,
+            ? './part-1-instagram-photos/instagram/photos/095_2019-05-27_Bx-JTT6BZv7.jpg'
+            : './part-1-instagram-photos/instagram/photos/086_2019-06-20_By9Zp11BdFF.jpg',
+        desc: `Dual-lane live counters tailored for ${guests} plates under our ${dining} curation—paired with covered timber verandah seating and evening gazebo lounges.`,
         meta: 'Pre-event family food tasting available'
       }
     ];
@@ -1070,33 +1210,123 @@
     });
   }
 
-  // Section 7: Signature Celebrations Scroll-Responsive Accordion
+  // Section 7: Signature Celebrations Smooth Continuous Scroll Accordion
   const celebrationAccordion = document.getElementById('celebrationsAccordion');
   const celebrationPanes = celebrationAccordion
     ? Array.from(celebrationAccordion.querySelectorAll('.celebration-pane'))
     : [];
+  const celebrationPaneNodes = celebrationPanes.map((pane) => ({
+    pane,
+    media: pane.querySelector('.celebration-pane__media'),
+    stripTitle: pane.querySelector('.celebration-pane__strip-title'),
+    body: pane.querySelector('.celebration-pane__body')
+  }));
+
+  if (celebrationAccordion && !prefersReducedMotion) {
+    celebrationAccordion.classList.add('is-js-driven');
+  }
 
   let activeCelebrationIdx = 0;
   let hoveredCelebrationIdx = -1;
   let manualCelebrationIdx = -1;
   let manualCelebrationScrollY = window.scrollY;
   let lastCelebrationScrollY = window.scrollY;
+  let targetCelebrationCursor = 0;
+  let smoothCelebrationCursor = 0;
+  let celebrationRafId = null;
+  let lastCelebrationFrameTime = 0;
+  let lastCelebrationStacked = null;
 
-  function setActiveCelebrationPane(targetIdx) {
-    const safeIdx = clamp(targetIdx, 0, Math.max(0, celebrationPanes.length - 1));
-    if (safeIdx === activeCelebrationIdx && celebrationPanes[safeIdx]?.classList.contains('is-active')) {
-      return;
+  function applyCelebrationCursor(cursor) {
+    if (!celebrationPaneNodes.length) return;
+    const vw = window.innerWidth || document.documentElement.clientWidth || 390;
+    const isStacked = vw <= 900;
+    const minH = clamp(vw * 0.118, 44, 50);
+    const maxH = clamp(vw * 0.65, 242, 286);
+
+    if (lastCelebrationStacked !== null && lastCelebrationStacked !== isStacked) {
+      celebrationPaneNodes.forEach(({ pane }) => {
+        pane.style.height = '';
+        pane.style.flex = '';
+        pane.style.borderRadius = '';
+      });
     }
-    activeCelebrationIdx = safeIdx;
-    celebrationPanes.forEach((pane, idx) => {
-      const isActive = idx === safeIdx;
+    lastCelebrationStacked = isStacked;
+
+    const nearestIdx = clamp(Math.round(cursor), 0, celebrationPaneNodes.length - 1);
+    activeCelebrationIdx = nearestIdx;
+
+    celebrationPaneNodes.forEach(({ pane, media, stripTitle, body }, idx) => {
+      const isActive = idx === nearestIdx;
       pane.classList.toggle('is-active', isActive);
       pane.setAttribute('aria-expanded', isActive ? 'true' : 'false');
+
+      if (prefersReducedMotion) return;
+
+      const raw = clamp(1 - Math.abs(idx - cursor), 0, 1);
+      const t = raw * raw * (3 - 2 * raw);
+
+      if (isStacked) {
+        pane.style.height = `${(minH + (maxH - minH) * raw).toFixed(2)}px`;
+        pane.style.borderRadius = `${(15 + 3 * t).toFixed(2)}px`;
+      } else {
+        pane.style.flex = `${(0.46 + (4.9 - 0.46) * raw).toFixed(3)} 1 0%`;
+      }
+
+      if (stripTitle) {
+        stripTitle.style.opacity = clamp(1 - raw * 2.6, 0, 1).toFixed(3);
+      }
+      if (body) {
+        const bodyP = clamp((raw - 0.56) / 0.34, 0, 1);
+        const bodyEased = bodyP * bodyP * (3 - 2 * bodyP);
+        body.style.opacity = bodyEased.toFixed(3);
+        body.style.transform = `translate3d(0, ${lerp(12, 0, bodyEased).toFixed(1)}px, 0)`;
+      }
+      if (media) {
+        media.style.transform = `scale(${lerp(1.06, 1.0, t).toFixed(4)})`;
+      }
     });
   }
 
+  function stepCelebrationsAnimation(now) {
+    if (!lastCelebrationFrameTime) lastCelebrationFrameTime = now;
+    const dt = clamp((now - lastCelebrationFrameTime) / 1000, 0.001, 0.05);
+    lastCelebrationFrameTime = now;
+
+    const diff = targetCelebrationCursor - smoothCelebrationCursor;
+    if (Math.abs(diff) <= 0.0015) {
+      smoothCelebrationCursor = targetCelebrationCursor;
+      applyCelebrationCursor(smoothCelebrationCursor);
+      celebrationRafId = null;
+      lastCelebrationFrameTime = 0;
+      return;
+    }
+
+    const factor = 1 - Math.exp(-8.5 * dt);
+    smoothCelebrationCursor += diff * factor;
+    applyCelebrationCursor(smoothCelebrationCursor);
+    celebrationRafId = requestAnimationFrame(stepCelebrationsAnimation);
+  }
+
+  function setCelebrationTargetCursor(cursorVal) {
+    const maxIdx = Math.max(0, celebrationPaneNodes.length - 1);
+    targetCelebrationCursor = clamp(cursorVal, 0, maxIdx);
+
+    if (prefersReducedMotion) {
+      const snapped = Math.round(targetCelebrationCursor);
+      smoothCelebrationCursor = snapped;
+      applyCelebrationCursor(snapped);
+      return;
+    }
+
+    if (!celebrationRafId) {
+      lastCelebrationFrameTime = 0;
+      celebrationRafId = requestAnimationFrame(stepCelebrationsAnimation);
+    }
+  }
+
   function updateCelebrationsScroll() {
-    if (!celebrationAccordion || !celebrationPanes.length) return;
+    if (!celebrationAccordion || !celebrationPaneNodes.length) return;
     if (Math.abs(window.scrollY - lastCelebrationScrollY) > 6) {
       hoveredCelebrationIdx = -1;
       lastCelebrationScrollY = window.scrollY;
@@ -1111,26 +1341,21 @@
     const vh = window.innerHeight || 800;
     const accTop = celebrationAccordion.getBoundingClientRect().top;
     const isStacked = window.innerWidth <= 900;
-    const startY = vh * (isStacked ? 0.72 : 0.80);
-    const endY = vh * (isStacked ? -0.26 : 0.06);
+    const startY = vh * (isStacked ? 0.84 : 0.82);
+    const endY = vh * (isStacked ? -0.52 : 0.04);
     const p = clamp((startY - accTop) / Math.max(1, startY - endY), 0, 1);
-    const targetIdx = clamp(
-      Math.floor(p * celebrationPanes.length * 0.9999),
-      0,
-      celebrationPanes.length - 1
-    );
-    setActiveCelebrationPane(targetIdx);
+    setCelebrationTargetCursor(p * (celebrationPaneNodes.length - 1));
   }
 
   function activateOrOpenCelebrationPane(idx) {
-    if (idx === activeCelebrationIdx) {
+    if (idx === activeCelebrationIdx && Math.abs(smoothCelebrationCursor - idx) < 0.25) {
       openLightbox(CELEBRATION_PANES, idx);
       return;
     }
     hoveredCelebrationIdx = -1;
     manualCelebrationIdx = idx;
     manualCelebrationScrollY = window.scrollY;
-    setActiveCelebrationPane(idx);
+    setCelebrationTargetCursor(idx);
   }
 
   celebrationAccordion?.addEventListener('pointerleave', () => {
@@ -1146,7 +1371,7 @@
     pane.addEventListener('pointerenter', (e) => {
       if (e.pointerType === 'mouse' && window.innerWidth > 900) {
         hoveredCelebrationIdx = idx;
-        setActiveCelebrationPane(idx);
+        setCelebrationTargetCursor(idx);
       }
     });
 
@@ -1164,6 +1389,7 @@
     if (!item) return;
     lightboxImg.src = item.img;
     lightboxImg.alt = item.title;
+    lightboxImg.style.objectPosition = item.pos || 'center center';
     lightboxBadge.textContent = item.badge;
     lightboxTitle.textContent = item.title;
     lightboxDesc.textContent = item.desc;
@@ -1241,7 +1467,7 @@
     e.preventDefault();
     const name = document.getElementById('bookName')?.value.trim() || 'Guest';
     const occasion = bookOccasion?.value || 'Celebration';
-    bookingFeedback.textContent = `Thank you, ${name}! Your ${occasion} walkthrough request at 4 Seasons has been noted. For urgent dates, call 62992 25445.`;
+    bookingFeedback.textContent = `Thank you, ${name}! Your ${occasion} walkthrough request at The Vishwanath Farms has been noted. For urgent dates, call 99559 97964.`;
     bookingForm.reset();
   });
 
@@ -1250,7 +1476,7 @@
     e.preventDefault();
     const val = callbackInput?.value.trim();
     if (!val) return;
-    callbackFeedback.textContent = `Received (${val}). We will send available 4 Seasons dates and hall packages shortly.`;
+    callbackFeedback.textContent = `Received (${val}). We will send available Vishwanath Farms dates and estate packages shortly.`;
     callbackInput.value = '';
   });
 
@@ -1274,7 +1500,7 @@
   const wavyRibbonTextPath = document.getElementById('wavyRibbonTextPath');
   if (wavyRibbonText && wavyRibbonTextPath) {
     const unit =
-      '4 SEASONS BANQUET HALL   ✦   BAJRANGPURI, PATNA   ✦   500+ GUEST CAPACITY   ✦   FLORAL MANDAP & STAGE   ✦   50+ CAR PARKING   ✦   CALL 62992 25445   ✦   ';
+      'THE VISHWANATH FARMS   ✦   BAIRIYA, PATNA   ✦   1,500+ GUEST CAPACITY   ✦   STARLIGHT LAWNS & PAVILIONS   ✦   200+ CAR PARKING   ✦   CALL 99559 97964   ✦   ';
     wavyRibbonTextPath.textContent = '';
     const firstSpan = document.createElementNS('http://www.w3.org/2000/svg', 'tspan');
     firstSpan.textContent = unit;
@@ -1397,42 +1623,42 @@
   const MOOD_DECK = [
     {
       tag: 'EVENINGS',
-      title: 'Coffered Hall',
+      title: 'Velvet Chandelier',
       metaKey: 'Capacity',
-      metaVal: '150–500+ GUESTS',
-      desc: 'Pillar-free celebration hall beneath glowing gold coffers, teal velvet lounge sofas, and a sweeping red carpet aisle.',
+      metaVal: 'UP TO 1,500+ GUESTS',
+      desc: 'Pleated crimson velvet drapery beneath warm crystal chandeliers crafted for regal indoor receptions and sangeet nights.',
       spaceIndex: 0
     },
     {
       tag: 'CEREMONIES',
-      title: 'Mandap Stage',
-      metaKey: 'Styling',
-      metaVal: 'ROSE & FAIRY LIGHTS',
-      desc: 'Ornate gold arch backdrops dressed in fresh pink roses, marigold festoons, and pin-spot bridal seating lighting.',
+      title: 'Starlight Canopy',
+      metaKey: 'Setting',
+      metaVal: 'OPEN-AIR LAWN GALA',
+      desc: 'Radiant fairy-light strings stretched overhead across expansive evening lawns toward the main illuminated celebration stage.',
       spaceIndex: 2
     },
     {
       tag: 'DINING',
-      title: 'Royal Buffet',
+      title: 'Timber Pavilion',
       metaKey: 'Service',
-      metaVal: 'PURE VEG · LIVE COUNTERS',
-      desc: 'Brass-ware chafing stations, sizzling tandoor breads, and flowing dual-lane guest dining with zero crowding.',
+      metaVal: 'CUSTOM CATERING FLOW',
+      desc: 'Covered verandah dining furnished with carved wooden chairs and marble tables for relaxed multi-cuisine family hospitality.',
       spaceIndex: 3
     },
     {
-      tag: 'BIRTHDAYS',
-      title: 'Birthday Gala',
+      tag: 'GATHERINGS',
+      title: 'Garden Gazebo',
       metaKey: 'Format',
-      metaVal: '80–300 GUESTS',
-      desc: 'Pastel and metallic balloon arches, illuminated tiered cake tables, and relaxed family sofa clusters.',
-      spaceIndex: 4
+      metaVal: 'THE ISLAND · 300–450 GUESTS',
+      desc: 'Open-air illuminated stone pavilion nestled beneath mature estate canopy trees for haldi welcomes, cocktails, and toasts.',
+      spaceIndex: 5
     },
     {
       tag: 'ARRIVALS',
-      title: 'Grand Portico',
+      title: 'Lantern Tunnel',
       metaKey: 'Parking',
-      metaVal: '50+ CARS · 6 AC SUITES',
-      desc: 'Warm floral entrance pillars and etched jali glass doors leading directly from the valet courtyard.',
+      metaVal: '200+ CARS · 9 AM–7 PM VISITS',
+      desc: 'Warm geometric orb lanterns, candle shelves, and floral borders creating an unforgettable grand baraat entry.',
       spaceIndex: 1
     }
   ];
@@ -1771,7 +1997,7 @@
   // Init
   initSiteIntro();
   resizeHeroCanvas();
-  preloadHeroFrames();
+  heroSeq.preload();
   renderSpaces();
   renderMoodCards();
   initScrollReveals();
